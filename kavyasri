@@ -1,0 +1,60 @@
+<html>
+<head>
+<tittle>registration form</tittle>
+<link type="stylesheet"href="styles.css">
+<style>
+body
+{
+background-color:#blue;
+}
+</style>
+</head>
+<center>
+<h1>registration page</h1>
+<form action="registration"method="get">
+<label>first name</label><input type="text"name="fname">
+<br>
+<label>last name</label><input type="text"name="lname">
+<br>
+<label>father name</label><input type="text"name="faname">
+<br>
+<label>mother name</label><input type="text"name="mname">
+<br>
+<label>sister name</label><input type="text"name="sname">
+<br>
+<label>data of birth</label><input type="date"name="dob">
+<br>
+<label>email</label>
+<input type="email"name="email">
+<br>
+<label>gender</label>
+<input type="radio"name="gender">male</input>
+<input type="radio"name="gender">female</input>
+<br>
+<label>phone no</label>
+<input type="number"name="phno">
+<br>
+<label>address</label>
+<input type="text area"rows=5 cols=5 name="addr">
+<br>
+<input type="checkbox">Accept terms and conditions
+<br>
+<label>hallticket</label>
+<input type="textnumber"name="halln0">
+<br>
+<label>branch</label>
+<select name="ops">
+<option value=05>CSE</option>
+<option value=66>CSM</option>
+<option value=02>EEE</option>
+<option value=04>ECE</option>
+<option value=08>AIML</option>
+<option value=06>IT</option>
+</select>
+<br>
+<button type="submit">submit</button>
+<button type="reset">reset</button>
+</form>
+</center>
+</body>
+</html>
